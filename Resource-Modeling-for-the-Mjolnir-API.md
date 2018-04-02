@@ -61,5 +61,4 @@
 | /applications/brands/{id} | GET | Gets all applications associated with a given brand ID*. |
 | /application/{id} | DELETE | Deletes an existing application for a given ID*. |
 
-
 \* The value of the ID comes from the route parameter.
