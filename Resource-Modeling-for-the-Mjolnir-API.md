@@ -8,10 +8,10 @@
 | /users/{id} | PUT | Updates an existing user. |
 | /users | GET | Get all users. |
 | /users/{id} | GET | Get a single user for a given ID*. |
-| /users/{id} | DELETE | Deletes an existing user for a given ID*. |
 | /users/{id}/actions | GET | Gets all actions associated with a user ID*. |
 | /users/{id}/brands | GET | Gets all brands associated with a user ID*. |
 | /users/{id}/applications | GET | Gets all applications associated with a user ID*. |
+| /users/{id} | DELETE | Deletes an existing user for a given ID*. |
 
 ### Actions
 
@@ -43,7 +43,7 @@
 | /brands/users/{id} | GET | Gets all brands associated with a user ID*. |
 | /brands/applications/{id} | GET | Gets all brands associated with an application ID*. |
 | /brands/actions/{id} | GET | Gets all brands associated with an action ID*. |
-| /brands/{id}/actions | DELETE | Gets all actions for a given brand ID*. |
+| /brands/{id}/ | DELETE | Deletes an existing brand for a given ID*. |
 
 ### Applications
 
